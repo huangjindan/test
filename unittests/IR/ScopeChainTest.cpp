@@ -65,4 +65,21 @@ TEST(IRScopeChainTest, BasicScopeChainTest) {
   EXPECT_EQ(3, loadsFromNonglobals); // "alpha", "beta", "delta"
 }
 
+int test01(int value){
+  if(value = 5){
+    return 1;
+  }else if(value == 8){
+    return 0
+  }
+  return -1;
+}
+
+void test2(int a){
+  if(a == 10){
+    return;
+  }
+  int m = 100 / test01(a);
+  return;
+}
+
 } // end anonymous namespace
