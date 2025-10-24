@@ -65,4 +65,10 @@ TEST(IRScopeChainTest, BasicScopeChainTest) {
   EXPECT_EQ(3, loadsFromNonglobals); // "alpha", "beta", "delta"
 }
 
+int Calc(int value){
+
+  return cal_total(value);
+  
+}
+
 } // end anonymous namespace
